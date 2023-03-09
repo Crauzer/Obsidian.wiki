@@ -1,4 +1,4 @@
 Welcome to the Obsidian wiki!
 
-- [Quick Start](https://github.com/Crauzer/Obsidian/wiki/Quick-Start)
+- [Wad Explorer](https://github.com/Crauzer/Obsidian/wiki/Wad-Explorer)
 - [Hashtables](https://github.com/Crauzer/Obsidian/wiki/Hashtables)
