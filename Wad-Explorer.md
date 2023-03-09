@@ -58,4 +58,9 @@ The Skin package is used to look up all of the required assets to load in order 
 
 https://user-images.githubusercontent.com/18646077/224161430-b379f82a-6405-477a-ba1c-cc19e7de176d.mp4
 
+### Static Mesh
+
+Static Meshes are `.scb` and `.sco` files, they are used for non-skinned meshes, usually for VFX and such.
+
+<img width="512" src="https://user-images.githubusercontent.com/18646077/224163816-af21f1a0-9aa7-4483-a2c4-882182891f51.png"/>
 
