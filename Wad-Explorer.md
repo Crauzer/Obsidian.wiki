@@ -33,3 +33,29 @@ This preview is used for viewing image file formats - `.tex` `.dds` `.png` `.jpe
 <img width="512" src="https://user-images.githubusercontent.com/18646077/224154709-2c2de4f0-cba6-49d1-bbfd-ccede70abd7d.png"/>
 
 Additionally, the previewed image can be saved as a PNG file by right-clicking it and selecting `Save as PNG` from the context menu
+
+## Text Preview
+
+Text-based file formats (`.js` `.json`) and `.bin` files are previewed in an embedded read-only [VS Code](https://code.visualstudio.com/) instance ([Monaco Editor](https://microsoft.github.io/monaco-editor/) more specifically)
+
+<img width="512" src="https://user-images.githubusercontent.com/18646077/224156295-7ce882f4-0e9e-4daa-8559-d51fe3b8c331.png"/>
+
+`.bin` files are converted into the [ritobin](https://github.com/moonshadow565/ritobin) format before being shown.
+
+## Viewport Preview
+
+3D file formats (`.skn/.skl` `.scb/.sco`) are previewed in a [ThreeJS](https://threejs.org/) viewport.
+
+You can also export the scene into a glTF file.
+
+### Skin Package
+
+A "Skin Package" is a `.bin` file which resides in a character's `skins` directory and is used to preview character skins.
+
+Example: `data/characters/aatrox/skins/skin0.bin`
+
+The Skin package is used to look up all of the required assets to load in order to render the model. You can toggle animation loading in the settings with the `Load Skinned Mesh Animations` checkbox.
+
+https://user-images.githubusercontent.com/18646077/224161430-b379f82a-6405-477a-ba1c-cc19e7de176d.mp4
+
+
