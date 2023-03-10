@@ -64,3 +64,8 @@ Static Meshes are `.scb` and `.sco` files, they are used for non-skinned meshes,
 
 <img width="512" src="https://user-images.githubusercontent.com/18646077/224163816-af21f1a0-9aa7-4483-a2c4-882182891f51.png"/>
 
+# Filter
+
+You can find a filter in the toolbar on the right whenever you have a Wad file opened. This filter can be used for filtering files and directories in the currently selected Wad tab and is unique for each tab.
+
+Obsidian also has support for filtering using Regex queries to satisfy power-user needs. This functionality can be toggled by clicking the button next to the filter input field. You can find out more about how Regex works and how to make your own queries here: https://regex101.com, https://regexr.com
